@@ -219,10 +219,11 @@ p {
   margin: 0;
 }
 
-.portrait-svg {
+.portrait-image {
   display: block;
   width: 100%;
   height: auto;
+  border-radius: var(--radius-xl);
   filter: drop-shadow(12px 12px 0 var(--black));
 }
 
@@ -288,9 +289,10 @@ p {
   gap: clamp(46px, 7vw, 108px);
 }
 
-.circle-portrait svg {
+.about-portrait-image {
   display: block;
   width: 100%;
+  border-radius: var(--radius-xl);
   filter: drop-shadow(10px 10px 0 var(--black));
 }
 
