@@ -249,6 +249,10 @@ p {
   text-align: left;
 }
 
+.service-grid {
+  justify-content: center;
+}
+
 .comic-card {
   overflow: hidden;
   border: var(--stroke);
@@ -554,6 +558,11 @@ p {
   .video-grid,
   .ai-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .service-grid {
+    max-width: 760px;
+    margin-inline: auto;
   }
 }
 
